@@ -1,0 +1,29 @@
+---
+import { Tabs, TabItem, Code } from "@astrojs/starlight/components"
+
+interface CodeInfo {
+  code: string
+  lang: string
+  fileName: string
+}
+
+interface Props {
+  codeFiles: CodeInfo[]
+}
+
+const { codeFiles } = Astro.props
+---
+
+<div class="demo-area">
+  <slot />
+</div>
+
+<Tabs>
+  {
+    codeFiles.map((codeFile) => (
+      <TabItem label={codeFile.fileName}>
+        <Code code={codeFile.code} lang={codeFile.lang} />
+      </TabItem>
+    ))
+  }
+</Tabs>
