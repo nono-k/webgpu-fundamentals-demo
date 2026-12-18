@@ -13,6 +13,7 @@ export default defineConfig({
 					label: '基本',
 					items: [
 						{ label: '三角形をテクスチャに描く', slug: 'basics/triangle-to-texture' },
+            { label: 'GPU上で計算を実行する', slug: 'basics/webgpu-simple-compute' },
 					],
 				},
 			],
