@@ -16,6 +16,13 @@ export default defineConfig({
             { label: 'GPU上で計算を実行する', slug: 'basics/webgpu-simple-compute' },
 					],
 				},
+        {
+          label: 'シェーダへのデータ渡し',
+          items: [
+            { label: 'inter-stage変数 - 三角形の補完', slug: 'inter-stage/webgpu-inter-stage-variables-triangle' },
+            { label: 'inter-stage変数 - @builtin(position)の仕組み', slug: 'inter-stage/webgpu-fragment-shader-builtin-position' },
+          ]
+        },
 			],
 		}),
 	],
