@@ -1,0 +1,10 @@
+---
+import WebGPUDemoLayout from "@/components/WebGPUDemoLayout.astro"
+import tsCode from "./main.ts?raw"
+---
+
+<WebGPUDemoLayout codeFiles={[{ code: tsCode, lang: "ts", fileName: "main.ts" }]}>
+  <canvas width="640" height="480"></canvas>
+</WebGPUDemoLayout>
+
+<script src="./main.ts"></script>

@@ -24,6 +24,8 @@ export default defineConfig({
             { label: 'ユニフォーム - 三角形の色を変える', slug: 'uniforms/webgpu-simple-triangle-uniforms' },
             { label: 'ユニフォーム - ランダムな複数の三角形01', slug: 'uniforms/webgpu-simple-triangle-uniforms-multiple' },
             { label: 'ユニフォーム - ランダムな複数の三角形02', slug: 'uniforms/webgpu-simple-triangle-uniforms-split' },
+            { label: 'ストレージバッファ - ストレージバッファを使用したインスタンス化', slug: 'storage-buffer/webgpu-simple-triangle-storage-buffer-split' },
+            { label: 'ストレージバッファ - 頂点データにストレージバッファを使用する', slug: 'storage-buffer/webgpu-storage-buffer-vertices' },
           ]
         },
 			],
