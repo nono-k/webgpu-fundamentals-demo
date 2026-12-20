@@ -26,6 +26,8 @@ export default defineConfig({
             { label: 'ユニフォーム - ランダムな複数の三角形02', slug: 'uniforms/webgpu-simple-triangle-uniforms-split' },
             { label: 'ストレージバッファ - ストレージバッファを使用したインスタンス化', slug: 'storage-buffer/webgpu-simple-triangle-storage-buffer-split' },
             { label: 'ストレージバッファ - 頂点データにストレージバッファを使用する', slug: 'storage-buffer/webgpu-storage-buffer-vertices' },
+            { label: '頂点バッファ', slug: 'vertex-buffer/webgpu-vertex-buffers' },
+            { label: '頂点バッファ - 頂点バッファを使用したインスタンス化', slug: 'vertex-buffer/webgpu-vertex-buffers-per-vertex-colors' },
           ]
         },
 			],
