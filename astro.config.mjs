@@ -21,6 +21,9 @@ export default defineConfig({
           items: [
             { label: 'inter-stage変数 - 三角形の補完', slug: 'inter-stage/webgpu-inter-stage-variables-triangle' },
             { label: 'inter-stage変数 - @builtin(position)の仕組み', slug: 'inter-stage/webgpu-fragment-shader-builtin-position' },
+            { label: 'ユニフォーム - 三角形の色を変える', slug: 'uniforms/webgpu-simple-triangle-uniforms' },
+            { label: 'ユニフォーム - ランダムな複数の三角形01', slug: 'uniforms/webgpu-simple-triangle-uniforms-multiple' },
+            { label: 'ユニフォーム - ランダムな複数の三角形02', slug: 'uniforms/webgpu-simple-triangle-uniforms-split' },
           ]
         },
 			],
