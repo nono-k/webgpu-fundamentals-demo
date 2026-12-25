@@ -28,6 +28,8 @@ export default defineConfig({
             { label: 'ストレージバッファ - 頂点データにストレージバッファを使用する', slug: 'storage-buffer/webgpu-storage-buffer-vertices' },
             { label: '頂点バッファ', slug: 'vertex-buffer/webgpu-vertex-buffers' },
             { label: '頂点バッファ - 頂点バッファを使用したインスタンス化', slug: 'vertex-buffer/webgpu-vertex-buffers-per-vertex-colors' },
+            { label: 'テクスチャ - 補間を使用したテクスチャの描画', slug: 'texture/webgpu-simple-textured-quad-linear' },
+            { label: 'テクスチャ - MinFilter', slug: 'texture/webgpu-simple-textured-quad-mipmapfilter' },
           ]
         },
 			],
